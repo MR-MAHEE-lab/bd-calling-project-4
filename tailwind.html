@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BodyHouse - Fitness</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-black text-white">
+
+  <!-- Navbar -->
+  <header class="flex justify-between items-center px-8 py-4 bg-black">
+    <div class="flex flex-col items-start leading-none">
+      <a href="#" class="text-3xl font-extrabold flex items-center space-x-1">
+        <img src="images/logo_left.png" alt="">
+        <span class="text-orange-400">Bodyshape</span>
+        <img src="images/logo_right.png" alt="">
+      </a>
+      <span class="text-xs text-orange-400">Unleash your inner athlete</span>
+    </div>
+    <nav>
+      <ul class="flex space-x-8">
+        <li><a href="#" class="hover:text-orange-400">Home</a></li>
+        <li><a href="#" class="hover:text-orange-400">Services</a></li>
+        <li><a href="#" class="hover:text-orange-400">About</a></li>
+        <li><a href="#" class="hover:text-orange-400">Contacts</a></li>
+        <li><a href="#" class="bg-orange-500 px-4 py-2 rounded-lg hover:bg-orange-600">Join Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+<section id="home" 
+  class="min-h-screen flex items-center bg-contain bg-right bg-no-repeat w-full" 
+  style="background-image: url('images/banner.png');">
+  <div class="container mx-auto px-6 text-left">
+    <h2 class="text-5xl font-bold mb-6">Transform <br>Your Body</h2>
+    <p class="text-lg mb-6 max-w-lg">Achieve your fitness goals with expert trainers and personalized workout plans.</p>
+    <div class="space-x-4">
+      <a href="#plans" class="bg-orange-500 px-6 py-3 rounded-lg shadow hover:bg-orange-600">Get Started</a>
+      <a href="#services" class="border border-white px-6 py-3 rounded-lg hover:bg-white hover:text-black">Learn More</a>
+    </div>
+  </div>
+</section>
+<!-- Floating Social Box Between Hero and Fitness Plans -->
+<div class="absolute top-[90vh] left-8 z-50 bg-orange-500 p-4 rounded-xl flex flex-col items-center gap-4 shadow-lg">
+  <div class="flex gap-4 text-xl text-white">
+    <a href="#"><i class="fab fa-google hover:text-red-500"></i></a>
+    <a href="#"><i class="fab fa-facebook hover:text-blue-600"></i></a>
+    <a href="#"><i class="fab fa-twitter hover:text-sky-400"></i></a>
+  </div>
+</div>
+
+<!-- Fitness Plans & Nutritions -->
+<section id="services" 
+  class="min-h-screen flex items-center bg-contain bg-right bg-no-repeat w-full" 
+  style="background-image: url('images/roated_banner.png');">
+  <div class="container mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold mb-12">Fitness Plans & <span class="text-orange-500">Nutritions</span></h3>
+    
+    <!-- Grid Layout -->
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Item -->
+      <div class="p-6 bg-transparent rounded-xl shadow hover:scale-105 transition border border-gray-700">
+        <i class="fas fa-weight text-orange-500 text-4xl mb-4"></i>
+        <h4 class="font-bold text-xl mb-2">Weight Loss</h4>
+        <p class="text-gray-400 text-sm">Weight loss is an overall decrease in body mass through calorie deficit and exercises.</p>
+      </div>
+
+      <div class="p-6 bg-transparent rounded-xl shadow hover:scale-105 transition border border-gray-700">
+        <i class="fas fa-spa text-orange-500 text-4xl mb-4"></i>
+        <h4 class="font-bold text-xl mb-2">Classic Yoga</h4>
+        <p class="text-gray-400 text-sm">Yoga improves flexibility, posture, and reduces stress through mindful movements.</p>
+      </div>
+
+      <div class="p-6 bg-transparent rounded-xl shadow hover:scale-105 transition border border-gray-700">
+        <i class="fas fa-biking text-orange-500 text-4xl mb-4"></i>
+        <h4 class="font-bold text-xl mb-2">Cycling</h4>
+        <p class="text-gray-400 text-sm">Cycling is a great cardio workout that strengthens muscles and burns calories.</p>
+      </div>
+
+      <div class="p-6 bg-transparent rounded-xl shadow hover:scale-105 transition border border-gray-700">
+        <i class="fas fa-dumbbell text-orange-500 text-4xl mb-4"></i>
+        <h4 class="font-bold text-xl mb-2">Body Building</h4>
+        <p class="text-gray-400 text-sm">Bodybuilding builds muscle mass and improves overall physical strength.</p>
+      </div>
+
+      <div class="p-6 bg-transparent rounded-xl shadow hover:scale-105 transition border border-gray-700">
+        <i class="fas fa-bolt text-orange-500 text-4xl mb-4"></i>
+        <h4 class="font-bold text-xl mb-2">Musculation</h4>
+        <p class="text-gray-400 text-sm">Musculation focuses on controlled strength training for balanced muscle growth.</p>
+      </div>
+
+      <div class="p-6 bg-transparent rounded-xl shadow hover:scale-105 transition border border-gray-700">
+        <i class="fas fa-running text-orange-500 text-4xl mb-4"></i>
+        <h4 class="font-bold text-xl mb-2">Fitness Running</h4>
+        <p class="text-gray-400 text-sm">Running boosts stamina, burns calories, and improves cardiovascular health.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Subscribe Plans -->
+<section id="plans" class="py-16 bg-black">
+  <div class="container mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold mb-10">Subscribe To <span class="text-orange-500">Plans</span></h3>
+    <div class="flex flex-wrap justify-center gap-6">
+      <!-- Plan 1 -->
+      <div class="p-8 bg-transparent border border-gray-700 rounded-xl hover:scale-105 transition flex-1 max-w-xs h-96 flex flex-col justify-between"> 
+        <div>
+          <h4 class="text-2xl font-bold mb-2">FIT</h4>
+          <p class="mb-2">Basic Plan</p>
+        </div>
+        <div>
+          <p class="text-orange-500 text-3xl mb-1">₹1000 / month</p>
+          <p class="text-sm text-gray-400 mb-2">Streaming</p>
+          <p class="text-sm text-gray-400">Plan Exp: 14/12/2025</p>
+          <button class="bg-orange-500 px-6 py-3 rounded-lg mt-2">Select Plan</button>
+        </div>
+      </div>
+      <!-- Plan 2 -->
+      <div class="p-8 bg-transparent border-2 border-orange-500 rounded-xl hover:scale-105 transition flex-1 max-w-xs h-96 flex flex-col justify-between">
+        <div>
+          <h4 class="text-2xl font-bold mb-2">FIT+</h4>
+          <p class="mb-2">Recommended Plan</p>
+        </div>
+        <div>
+          <p class="text-orange-500 text-3xl mb-1">₹1200 / month</p>
+          <p class="text-sm text-gray-400 mb-2">Streaming</p>
+          <p class="text-sm text-gray-400">Plan Exp: 14/12/2025</p>
+          <button class="bg-orange-500 px-6 py-3 rounded-lg mt-2">Select Plan</button>
+        </div>
+      </div>
+      <!-- Plan 3 -->
+      <div class="p-8 bg-transparent border border-gray-700 rounded-xl hover:scale-105 transition flex-1 max-w-xs h-96 flex flex-col justify-between">
+        <div>
+          <h4 class="text-2xl font-bold mb-2">PRO</h4>
+          <p class="mb-2">Advanced Plan</p>
+        </div>
+        <div>
+          <p class="text-orange-500 text-3xl mb-1">₹1500 / month</p>
+          <p class="text-sm text-gray-400 mb-2">Streaming</p>
+          <p class="text-sm text-gray-400">Plan Exp: 14/12/2025</p>
+          <button class="bg-orange-500 px-6 py-3 rounded-lg mt-2">Select Plan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trainers -->
+<section id="trainers" class="py-16 bg-black">
+  <div class="container mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold mb-10">Join Our <span class="text-orange-500">Trainer</span></h3>
+    <div class="flex justify-center gap-6">
+      <img src="images/trainer_01.png" class="rounded-xl shadow-lg">
+      <img src="images/trainer_02.png" class="rounded-xl shadow-lg">
+      <img src="images/trainer_03.png" class="rounded-xl shadow-lg">
+    </div>
+  </div>
+</section>
+
+<!-- Why Join Us -->
+<section id="why" class="relative py-32 bg-black">
+  <div class="container mx-auto px-6">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <!-- Text with heading -->
+      <div class="space-y-6 text-white">
+        <h3 class="text-4xl font-bold mb-4">
+          Why Join <span class="text-orange-500">Us?</span>
+        </h3>
+        <ul class="space-y-4 text-lg">
+          <li><i class="fas fa-check text-orange-500"></i> Best Gym</li>
+          <li><i class="fas fa-check text-orange-500"></i> Expert Coaches</li>
+          <li><i class="fas fa-check text-orange-500"></i> Good Workout Facilities</li>
+          <li><i class="fas fa-check text-orange-500"></i> Consultation With Experts</li>
+        </ul>
+
+        <!-- See More Benefits Button -->
+        <a href="#"
+           class="inline-block mt-6 px-6 py-3 bg-orange-500 text-black font-semibold rounded-full hover:bg-orange-600 transition">
+           See More Benefits
+        </a>
+      </div>
+
+      <!-- Right side stair images with floating social box -->
+      <div class="relative h-[500px]">
+        <!-- First image (top stair) -->
+        <img src="images/join_us_01.png"
+             class="absolute w-[180px] h-[215px] top-0 right-0 rounded-xl shadow-lg">
+
+        <!-- Second image (bottom stair) -->
+        <img src="images/join_us_02.png"
+             class="absolute w-[180px] h-[215px] top-40 right-8 rounded-xl shadow-lg">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-800 py-10 border-t border-gray-700">
+  <div class="container mx-auto px-6 grid md:grid-cols-5 gap-8 text-gray-400">
+    <!-- Section 1: Logo + Support -->
+    <div class="flex flex-col items-start leading-none">
+      <a href="#" class="text-3xl font-extrabold flex items-center space-x-1">
+        <img src="images/logo_left.png" alt="">
+        <span class="text-orange-400">Bodyshape</span>
+        <img src="images/logo_right.png" alt="">
+      </a>
+      <p class="mt-2">Support your health & fitness journey with us.</p>
+    </div>
+
+    <!-- Section 2: Company -->
+    <div>
+      <h4 class="font-bold mb-4">Company</h4>
+      <ul class="space-y-2">
+        <li><a href="#" class="hover:text-orange-500">About</a></li>
+        <li><a href="#" class="hover:text-orange-500">Services</a></li>
+        <li><a href="#" class="hover:text-orange-500">Team</a></li>
+      </ul>
+    </div>
+
+    <!-- Section 3: Contact -->
+    <div>
+      <h4 class="font-bold mb-4">Contact</h4>
+      <ul class="space-y-2">
+        <li><a href="#" class="hover:text-orange-500">Email Us</a></li>
+        <li><a href="#" class="hover:text-orange-500">Call Us</a></li>
+        <li><a href="#" class="hover:text-orange-500">Location</a></li>
+      </ul>
+    </div>
+
+    <!-- Section 4: More -->
+    <div>
+      <h4 class="font-bold mb-4">More</h4>
+      <ul class="space-y-2">
+        <li><a href="#" class="hover:text-orange-500">Blog</a></li>
+        <li><a href="#" class="hover:text-orange-500">FAQ</a></li>
+        <li><a href="#" class="hover:text-orange-500">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <!-- Section 5: Popular Tags -->
+    <div>
+      <h4 class="font-bold mb-4">Popular Tags</h4>
+      <div class="flex flex-wrap gap-2">
+        <span class="px-3 py-1 bg-gray-800 rounded-lg">Fitness</span>
+        <span class="px-3 py-1 bg-gray-800 rounded-lg">Gym</span>
+        <span class="px-3 py-1 bg-gray-800 rounded-lg">Workout</span>
+        <span class="px-3 py-1 bg-gray-800 rounded-lg">Yoga</span>
+        <span class="px-3 py-1 bg-gray-800 rounded-lg">Bodybuilding</span>
+      </div>
+    </div>
+  </div>
+
+  <p class="text-center text-gray-500 mt-8">&copy; 2025 BodyHouse. All Rights Reserved.</p>
+</footer>
+
+
+</body>
+</html>
